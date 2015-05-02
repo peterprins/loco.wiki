@@ -2,6 +2,8 @@
 
 $_GET('my-var') is an object with the name value pairs that are in the URL of the current document that is being viewed
 
+**Example**
+
 ```JavaScript
 switch($_GET('page'){
    case 'home':
