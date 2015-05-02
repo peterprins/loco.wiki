@@ -1,1 +1,1 @@
-Welcome to the loco wiki!
+# What is Loco?
