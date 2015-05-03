@@ -4,7 +4,7 @@
 * [$ready](https://github.com/peterprins/loco/wiki/$ready)
 * [$ajax](https://github.com/peterprins/loco/wiki/$ajax)
 * [$loco](https://github.com/peterprins/loco/wiki/$loco)
-+ [addClass](https://github.com/peterprins/loco/wiki/addClass)
+..* [addClass](https://github.com/peterprins/loco/wiki/addClass)
 * [removeClass](https://github.com/peterprins/loco/wiki/removeClass)
 * [addHTML](https://github.com/peterprins/loco/wiki/addHTML)
 * [appendHTML](https://github.com/peterprins/loco/wiki/appendHTML)
