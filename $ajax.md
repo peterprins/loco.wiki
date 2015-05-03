@@ -9,7 +9,7 @@ $ajax is a function for loading json and other data asynchronously and then work
 $ajax('test.json', function( JSONdata ){
 
    // when the json data is available add it to the element
-   $loco("#my-element").addHTML( JSONdata );
+   $loco("#my-element").replaceHTML( JSONdata );
 
 });
 ```
