@@ -1,5 +1,7 @@
 # remove
 
+remove() removes the element(s)
+
 **Example**
 
 ```JavaScript
