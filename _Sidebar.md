@@ -1,11 +1,11 @@
-[$_GET('my-var')](https://github.com/peterprins/loco/wiki/$_GET(%27my-var%27))
+*[$_GET('my-var')](https://github.com/peterprins/loco/wiki/$_GET(%27my-var%27))
 
-[$_MOBILE](https://github.com/peterprins/loco/wiki/$_MOBILE)
+*[$_MOBILE](https://github.com/peterprins/loco/wiki/$_MOBILE)
 
-$ready
+*$ready
 
-$loco
+*$loco
 
-$ajax
+*$ajax
 
 
