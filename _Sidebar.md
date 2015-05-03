@@ -4,11 +4,11 @@
 * [$ready](https://github.com/peterprins/loco/wiki/$ready)
 * [$ajax](https://github.com/peterprins/loco/wiki/$ajax)
 * [$loco](https://github.com/peterprins/loco/wiki/$loco)
-..* .addClass()
-..* .removeClass()
-..* .updateHTML()
-..* .appendHTML()
-..* .replaceHTML()
+..* addClass()
+..* removeClass()
+..* updateHTML()
+..* appendHTML()
+..* replaceHTML()
 
 
 
