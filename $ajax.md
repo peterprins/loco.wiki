@@ -5,10 +5,10 @@ $ajax is a function for loading json and other data asynchronously and then work
 **Example**
 
 ```JavaScript
-// load some ajax
+// use ajax to load some json data asynchronously
 $ajax('test.json', function( JSONdata ){
 
-   // load the json data into the element
+   // when the json data is available add it to the element
    $loco("#my-element").addHTML( JSONdata );
 
 });
