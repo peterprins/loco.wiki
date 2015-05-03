@@ -1,5 +1,6 @@
-`$_GET('my var')`
-`$_MOBILE`
-`$ready`
-`$loco`
+$_GET('my var')
+$_MOBILE
+$ready
+$loco
+$ajax
 
