@@ -1,5 +1,7 @@
 # show
 
+show() shows the element(s)
+
 **Example**
 
 ```JavaScript
