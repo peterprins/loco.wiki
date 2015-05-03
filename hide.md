@@ -1,5 +1,7 @@
 # hide
 
+hide() hides the element(s)
+
 **Example**
 
 ```JavaScript
