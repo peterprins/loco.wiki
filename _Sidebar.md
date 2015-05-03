@@ -9,6 +9,15 @@
 * updateHTML()
 * appendHTML()
 * replaceHTML()
-
-
-
+* trimHTML()
+* addStyle()
+* removeStyle()
+* upperCase()
+* lowerCase()
+* camelCase()
+* setAttr()
+* removeAttr()
+* show()
+* hide()
+* remove()
+* JSON2UL()
