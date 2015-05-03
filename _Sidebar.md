@@ -6,7 +6,7 @@
 * [$loco](https://github.com/peterprins/loco/wiki/$loco)
 * addClass
 * removeClass
-* updateHTML
+* addHTML
 * appendHTML
 * replaceHTML
 * trimHTML
