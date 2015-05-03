@@ -1,5 +1,7 @@
 # $ajax
 
+$ajax is a function for loading json and other data asynchronously and then working with that data when it has been loaded and is ready
+
 **Example**
 
 ```JavaScript
