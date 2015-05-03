@@ -1,6 +1,6 @@
 # remove
 
-remove() removes the element(s)
+remove() removes the element(s) from the document
 
 **Example**
 
